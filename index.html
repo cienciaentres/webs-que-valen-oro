@@ -21,6 +21,9 @@ header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e0e0e0;z-i
 .wa{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;font-weight:700;font-size:15px;text-decoration:none;padding:12px 16px;border-radius:6px;white-space:nowrap;border:2px solid #1da851}
 .wa:hover{background:#1da851}
 .wa svg{width:20px;height:20px;fill:#fff;flex:0 0 20px}
+.tg{display:inline-flex;align-items:center;gap:8px;background:#229ed9;color:#fff;font-weight:700;font-size:15px;text-decoration:none;padding:12px 16px;border-radius:6px;white-space:nowrap;border:2px solid #1b87bc}
+.tg:hover{background:#1b87bc}
+.tg svg{width:20px;height:20px;fill:#fff;flex:0 0 20px}
 main{max-width:1100px;margin:auto;padding:16px}
 .controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
 .controls select{padding:11px;font-size:15px;border:1px solid #bbb;border-radius:6px;background:#fff;max-width:100%}
@@ -38,12 +41,18 @@ h2 a:hover{text-decoration:underline}
 .actions a,.actions button{padding:9px 14px;border-radius:6px;font-size:15px;cursor:pointer;text-decoration:none}
 .visit{background:#ffcf00;color:#111;font-weight:700;border:1px solid #d9ae00}
 .copy{background:#fff;color:#1f74b5;border:1px solid #1f74b5}
+.wa-card{display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;font-weight:700;border:1px solid #1da851}
+.wa-card:hover{background:#1da851}
+.wa-card svg{width:18px;height:18px;fill:#fff;flex:0 0 18px}
+.tg-card{display:inline-flex;align-items:center;gap:8px;background:#229ed9;color:#fff;font-weight:700;border:1px solid #1b87bc}
+.tg-card:hover{background:#1b87bc}
+.tg-card svg{width:18px;height:18px;fill:#fff;flex:0 0 18px}
 .pager{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:22px 0}
 .pager button{min-width:40px;padding:9px 10px;border:1px solid #ccc;background:#fff;border-radius:6px;cursor:pointer;font-size:15px}
 .pager button[aria-current]{background:#0e1d33;color:#fff;border-color:#0e1d33;font-weight:700}
 .empty{text-align:center;color:#666;padding:40px 0}
 footer{background:#0e1d33;color:#fff;text-align:center;padding:22px 16px;margin-top:10px}
-@media(max-width:640px){.head{flex-wrap:wrap}.brand{font-size:22px}.search{flex-basis:100%;order:3}.wa{order:2;margin-left:auto;padding:10px 12px;font-size:14px}.thumb{width:72px;height:72px;flex-basis:72px}.thumb img{width:44px;height:44px}h2{font-size:18px}}
+@media(max-width:640px){.head{flex-wrap:wrap}.brand{font-size:22px}.search{flex-basis:100%;order:3}.wa{order:2;margin-left:auto;padding:10px 12px;font-size:14px}.tg{order:2;padding:10px 12px;font-size:14px}.thumb{width:72px;height:72px;flex-basis:72px}.thumb img{width:44px;height:44px}h2{font-size:18px}}
 </style>
 </head>
 <body>
@@ -52,6 +61,7 @@ footer{background:#0e1d33;color:#fff;text-align:center;padding:22px 16px;margin-
 <div class="brand">Webs que valen <span class="oro">oro</span></div></a>
 <form class="search" id="searchForm"><input id="q" type="search" placeholder="Busca una web o lo que hace…" aria-label="Buscar"><button type="submit">Buscar</button></form>
 <a class="wa" href="https://wa.me/?text=Mira%20esta%20web%3A%20Webs%20que%20valen%20oro%2C%20webs%20%C3%BAtiles%20y%20curiosas%20explicadas%20en%20dos%20frases.%20https%3A//cienciaentres.github.io/webs-que-valen-oro/" target="_blank" rel="noopener" aria-label="Compartir por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.8C11.6 28.3 13.8 29 16 29c7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4C5.6 20 5 18 5 16 5 9.9 9.9 5 16 5s11 4.9 11 11-4.9 10.7-11 10.7zm6-8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Compartir por WhatsApp</a>
+<a class="tg" href="https://t.me/share/url?url=https%3A%2F%2Fcienciaentres.github.io%2Fwebs-que-valen-oro%2F&text=Mira%20esta%20web%3A%20Webs%20que%20valen%20oro%2C%20webs%20%C3%BAtiles%20y%20curiosas%20explicadas%20en%20dos%20frases." target="_blank" rel="noopener" aria-label="Compartir por Telegram"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16s5.8 13 13 13 13-5.8 13-13S23.2 3 16 3zm6.3 8.6-2 9.4c-.2.7-.6.8-1.2.5l-3.4-2.5-1.6 1.6c-.2.2-.3.3-.7.3l.3-3.5 6.3-5.7c.3-.2-.1-.4-.4-.1l-7.8 4.9-3.4-1c-.7-.2-.7-.7.2-1.1l13.2-5.1c.6-.2 1.1.2.9 1.3z"/></svg>Telegram</a>
 </div></header>
 <main>
 <div class="controls">
@@ -98,6 +108,8 @@ function render(){
         <div class="actions">
           <a class="visit" href="${i.url}" target="_blank" rel="noopener">Visitar web</a>
           <button class="copy" data-url="${i.url}">Copiar enlace</button>
+          <a class="wa-card" href="https://wa.me/?text=${encodeURIComponent(`Mira esta web: ${i.name}. ${i.description} ${i.url}`)}" target="_blank" rel="noopener" aria-label="Compartir ${i.name} por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.5L3 29l6.7-1.8C11.6 28.3 13.8 29 16 29c7.2 0 13-5.8 13-13S23.2 3 16 3zm0 23.7c-2 0-3.9-.5-5.6-1.5l-.4-.2-4.2 1.1 1.1-4.1-.3-.4C5.6 20 5 18 5 16 5 9.9 9.9 5 16 5s11 4.9 11 11-4.9 10.7-11 10.7zm6-8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.9-.8 2.1-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>WhatsApp</a>
+          <a class="tg-card" href="https://t.me/share/url?url=${encodeURIComponent(i.url)}&text=${encodeURIComponent(`Mira esta web: ${i.name}. ${i.description}`)}" target="_blank" rel="noopener" aria-label="Compartir ${i.name} por Telegram"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.8 3 16s5.8 13 13 13 13-5.8 13-13S23.2 3 16 3zm6.3 8.6-2 9.4c-.2.7-.6.8-1.2.5l-3.4-2.5-1.6 1.6c-.2.2-.3.3-.7.3l.3-3.5 6.3-5.7c.3-.2-.1-.4-.4-.1l-7.8 4.9-3.4-1c-.7-.2-.7-.7.2-1.1l13.2-5.1c.6-.2 1.1.2.9 1.3z"/></svg>Telegram</a>
         </div>
       </div>
     </article>`).join("")
